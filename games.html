@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaming Zone - Games</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h2 class="logo">GAMING ZONE</h2>
+    <nav id="navigation">
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="index.html#join">Join Us</a>
+    </nav>
+  </header>
+
+  <main class="content-section">
+    <h1>Available Games</h1>
+    <p>Search for a game or select a category.</p>
+    <label for="gameSearch">Search games:</label>
+    <input type="text" id="gameSearch" placeholder="Type a game name">
+
+    <div class="filters">
+      <button class="filter-button active" data-category="all">All</button>
+      <button class="filter-button" data-category="sports">Sports</button>
+      <button class="filter-button" data-category="action">Action</button>
+      <button class="filter-button" data-category="adventure">Adventure</button>
+    </div>
+
+    <div class="game-list">
+      <article class="game-card" data-category="sports" data-name="ea sports fc 27">
+        <div class="game-picture football" role="img" aria-label="Football game illustration">FC 27</div>
+        <h3>EA SPORTS FC 27</h3><p>Play football, build a team and compete with other players.</p>
+      </article>
+      <article class="game-card" data-category="action" data-name="call of duty">
+        <div class="game-picture callofduty" role="img" aria-label="Action game illustration">CALL OF DUTY</div>
+        <h3>Call of Duty</h3><p>An action game with exciting missions and challenges.</p>
+      </article>
+      <article class="game-card" data-category="adventure" data-name="ghost of tsushima">
+        <div class="game-picture ghost" role="img" aria-label="Samurai adventure game illustration">GHOST OF TSUSHIMA</div>
+        <h3>Ghost of Tsushima</h3><p>Explore an open world and experience a samurai story.</p>
+      </article>
+      <article class="game-card" data-category="action" data-name="far cry 6">
+        <div class="game-picture farcry" role="img" aria-label="Far Cry game illustration">FAR CRY 6</div>
+        <h3>Far Cry 6</h3><p>Explore an island and take part in an action adventure.</p>
+      </article>
+      <article class="game-card" data-category="adventure" data-name="hogwarts legacy">
+        <div class="game-picture hogwarts" role="img" aria-label="Magic adventure game illustration">HOGWARTS LEGACY</div>
+        <h3>Hogwarts Legacy</h3><p>Discover a magical world and learn new spells.</p>
+      </article>
+      <article class="game-card" data-category="sports" data-name="nba 2k">
+        <div class="game-picture nba" role="img" aria-label="Basketball game illustration">NBA 2K</div>
+        <h3>NBA 2K</h3><p>Play basketball and improve your skills on the court.</p>
+      </article>
+    </div>
+    <p id="noGames" hidden>No games found. Try another search.</p>
+  </main>
+
+  <footer></footer>
+</body>
+</html>
