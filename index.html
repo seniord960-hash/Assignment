@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaming Zone - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h2 class="logo">GAMING ZONE</h2>
+    <nav id="navigation">
+      <a href="mailto:seniord960@gmail.com">Contact</a>
+      <a href="index.html">Home</a>
+      <a href="games.html" target="_blank noopener">Games</a>
+      <a href="#join">Join Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h1>Welcome to Gaming Zone</h1>
+      <p>Gaming Zone is a website for people who love video games. Discover games, read about them and connect with other gamers.</p>
+      <a class="main-button" href="games.html" target="_blank noopener">View Games</a>
+    </section>
+
+    <section class="content-section">
+      <h2>About Gaming Zone</h2>
+      <p>This is a website to help gamers find games to play.</p>
+      <div class="boxes">
+        <div class="box"><h3>Discover Games</h3><p>Find games from different categories.</p></div>
+        <div class="box"><h3>Meet Gamers</h3><p>Connect with people who enjoy gaming.</p></div>
+        <div class="box"><h3>Have Fun</h3><p>Find something new to play in your free time.</p></div>
+      </div>
+    </section>
+
+    <section class="content-section" id="join">
+      <h2>Join Our Community</h2>
+      <p>Fill in the form below to show your interest.</p>
+      <form id="joinForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <label for="favourite">Favourite Game:</label>
+        <input type="text" id="favourite" placeholder="Enter your favourite game">
+        <button type="submit">Submit</button>
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer></footer>
+</body>
+</html>
